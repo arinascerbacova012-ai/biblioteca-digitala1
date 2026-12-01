@@ -26,9 +26,10 @@ Proiect realizat în cadrul lucrării individuale nr. 1 la disciplina **Planific
 3. Navigați în secțiunea **Catalog**, alegeți o carte (ex. *Atomic Habits*) și apăsați **Rezervă / Împrumută**.
 4. Confirmați rezervarea în fereastra modală **Confirmare Rezervare**.
 
-## Linkuri către prototipurile Figma
-* **Prototip aplicație (Biblioteca Digitală):(https://drive.google.com/file/d/1Qc3fns0R4sNyhij0f4t2YG5veRW0qMZ4/view?usp=drive_link )
-
+## Linkuri către prototipurile Figma și Video
+* **Prototip aplicație (Biblioteca Digitală):** https://www.figma.com/design/kM5XKbEjZMwtmIdvbWcMJ1/Untitled?node-id=0-1&t=cBJZXqrNo7rzp0B5-1
+* **Demonstrație video a prototipului:** (https://drive.google.com/file/d/1Qc3fns0R4sNyhij0f4t2YG5veRW0qMZ4/view?usp=drive_link )
+  
 ## Structura proiectului și fișierele lucrării
 * `README.md` — Documentația principală a proiectului.
 * `Lucrare_individuala_nr1.pdf` — Raportul complet al lucrării individuale (SRS, diagrame UML, capturi Figma).
