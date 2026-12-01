@@ -33,7 +33,6 @@ Proiect realizat în cadrul lucrării individuale nr. 1 la disciplina **Planific
 ## Structura proiectului și fișierele lucrării
 * `README.md` — Documentația principală a proiectului.
 * `Lucrare_individuala_nr1.pdf` — Raportul complet al lucrării individuale (SRS, diagrame UML, capturi Figma).
-* `folder1/lab1.txt` — Fișier auxiliar pentru organizarea structurii depozitului.
 
 ## Capturi de ecran
 <img width="899" height="534" alt="image" src="https://github.com/user-attachments/assets/6fa57ebb-dc79-439e-8ef6-e9d1c2694c04" />
